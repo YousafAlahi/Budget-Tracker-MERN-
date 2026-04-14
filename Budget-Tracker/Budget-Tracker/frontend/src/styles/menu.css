@@ -1,0 +1,51 @@
+nav > .container-fluid {
+  margin-left: 30px;
+  padding-right: 0;
+  transition: 0.5s all ease;
+}
+
+nav.navbar {
+  padding-top: 0;
+  padding-bottom: 0;
+  transition: 0.5s all ease;
+  background-color: #6a1b9a;
+}
+@media (max-width: 991px) {
+  nav {
+    margin-left: 0;
+    padding: 0;
+  }
+  nav > .container-fluid {
+    margin-left: 0;
+    padding-left: 0;
+  }
+  .navbar-brand {
+    margin-left: 10px;
+  }
+  .navbar-toggler {
+    margin-right: 10px;
+  }
+}
+@media (min-width: 991px) {
+  .navbar-expand-lg .navbar-nav {
+    flex-direction: row;
+    margin-left: 50px;
+  }
+}
+
+a.nav-link {
+  color: rgb(248, 248, 248);
+  margin-left: 10px;
+  font-size: 15px;
+}
+@media (max-width: 991px) {
+  .navbar-expand-lg .navbar-nav {
+    flex-direction: column;
+  }
+  .navbar-collapse {
+    background-color: #4c4c4c;
+  }
+  a.nav-link {
+    color: white;
+  }
+}
